@@ -3,7 +3,7 @@
   "mcpServers": {
     "gmail": {
       "type": "streamable-http",
-      "url": "https://preview.youmind.com/api/v1/mcp/gmail"
+      "url": "https://youmind.com/api/v1/mcp/gmail"
     }
   }
 }
