@@ -31,4 +31,4 @@ Codex reads the repository through `.agents/plugins/marketplace.json` and each p
 
 Upstream skills retain their original licenses, included in the corresponding plugin folders. Upstream sources are linked in each plugin’s `plugin.json`.
 
-Cloudflare and Notion icons use [Devicon](https://github.com/devicons/devicon) artwork; its license is included in each plugin's `com.youmind/LICENSE`. The PostHog icon comes from [PostHog's brand assets](https://brand.posthog.com/).
+Cloudflare and Notion icons use [Devicon](https://github.com/devicons/devicon) artwork; its license is included in each plugin's `com.youmind/LICENSE`. The PostHog icon comes from [PostHog's brand assets](https://brand.posthog.com/). The Obsidian icon uses [Simple Icons](https://github.com/simple-icons/simple-icons) artwork, released under CC0 1.0.

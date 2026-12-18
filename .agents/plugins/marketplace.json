@@ -101,6 +101,18 @@
       "category": "Productivity"
     },
     {
+      "name": "obsidian",
+      "source": {
+        "source": "local",
+        "path": "./plugins/obsidian"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "pdf",
       "source": {
         "source": "local",
